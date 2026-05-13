@@ -1,0 +1,8 @@
+# This is a sample text file for the word counting tool.
+# 这是供字数统计工具使用的示例文本文件。
+
+Hello world! This is a sample file.
+It has several words on multiple lines.
+
+OpenCode is an open source AI coding agent.
+It helps you write code faster.

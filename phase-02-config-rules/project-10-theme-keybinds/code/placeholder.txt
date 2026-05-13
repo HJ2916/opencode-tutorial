@@ -1,0 +1,3 @@
+# This directory is empty — the focus is on TUI customization, not code.
+# 本目录为空——重点是 TUI 个性化，不是代码。
+# OpenCode 在这里启动后，先用 /themes 看主题列表。

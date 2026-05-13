@@ -1,0 +1,3 @@
+# This directory is empty — the focus is on MCP configuration.
+# 本目录为空——重点是 MCP 配置。
+# Start opencode here after configuring MCP in opencode.json.
